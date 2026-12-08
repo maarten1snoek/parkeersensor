@@ -6,7 +6,7 @@ Gemaakt voor de opdracht **O2-TI** (Technische Informatica), HBO-ICT, Hogeschool
 
 ## Demo
 
-<!-- Sleep je filmpje hierheen in de GitHub-editor -->
+Zie het filmpje 
 
 ## Hardware
 
