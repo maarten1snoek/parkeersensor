@@ -6,7 +6,7 @@ Gemaakt voor de opdracht **O2-TI** (Technische Informatica), HBO-ICT, Hogeschool
 
 ## Demo
 
-Zie het filmpje 
+[Bekijk het filmpje](parkeersensor_video.mp4)
 
 ## Hardware
 
